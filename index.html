@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tarea 5 - Maquetación completa</title>
+    <link rel="stylesheet" href="Style.css" />
+    <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
+  </head>
+  <body>
+    <div class="cabecera">
+      <div class="logo_yredes ancho">
+        <div class="logo">
+          <a href="#"><img src="imagenes/logocabecera.jpg" alt="" /></a>
+        </div>
+        <div class="redes">
+          <a href="#">
+            <img src="imagenes/icono_facebook.jpg" alt="" />
+          </a>
+          <a href="#">
+            <img src="imagenes/icono_twitter.jpg" alt="" />
+          </a>
+          <a href="#">
+            <img src="imagenes/icono_instagram.jpg" alt="" />
+          </a>
+        </div>
+      </div>
+
+      <div class="menu ancho">
+        <a href="#">GALERIA</a>
+        <a href="#">PRECIOS</a>
+        <a href="#">CONTACTANOS</a>
+        <a href="#">EQUIPO</a>
+      </div>
+    </div>
+    <div class="promociones">
+      <div class="promociones_info ancho">
+        <h1>PROMOCIONES DE MARZO</h1>
+        <br />
+        <h3>
+          Se acerca la epoca de playa y por eso preparamos estas dos promociones
+          ideales para ti
+        </h3>
+        <br /><br />
+        <a href="#">Solicitar Promoción</a>
+        <a href="#">ver Video</a>
+      </div>
+    </div>
+    <div class="productos_science ancho">
+      <div class="productos_science_info">
+        <h2>Nuestros Productos</h2>
+        <br />
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit
+          voluptatum incidunt aut sed, vitae quas vel consequuntur dolorum ullam
+          neque assumenda totam. At expedita id minus voluptatem laudantium
+          laboriosam! Voluptates molestias soluta dicta cumque nostrum quas quia
+          totam sint minima. Officiis non consequuntur molestias libero at,
+          asperiores vero nam minima.
+        </p>
+      </div>
+      <div class="productos_science_img">
+        <img src="imagenes/fotovelas.jpg" alt="" />
+      </div>
+    </div>
+    <div class="buscamos_talento">
+      <div class="buscamos_talento_info ancho">
+        <h2>Buscamos talento para integrarlos a nuestro equipo</h2>
+        <br />
+        <div class="buscamos_talento_img">
+          <img src="imagenes/fotoaromatizante.jpg" alt="" />
+        </div>
+        <div class="buscamos_talento_texto">
+          <h3>Puesto de trabajo para recepcionista</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae
+            optio sunt provident perferendis reiciendis expedita, aliquid
+            molestias accusamus, quod vero maiores commodi deserunt pariatur,
+            illum distinctio. Sit sunt magnam aut.
+          </p>
+          <br />
+          <h3>Puesto de trabajo para Masajista</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Eaque
+            laudantium soluta culpa quidem veniam voluptas. CorLorem ipsum dolor
+            sit amet consectetur adipisicing elit. Repudiandae optio sunt
+            provident perferendis reiciendis expedita, aliquid molestias
+            accusamus, quod vero maiores commodi deserunt pariatur, illum
+            distinctio. Sit sunt magnam aut.
+          </p>
+          <br />
+          <h3>Puesto de trabajo para Nutriólogo</h3>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae
+            optio sunt provident perferendis reiciendis expedita, aliquid
+            molestias accusamus, quod vero maiores commodi deserunt pariatur,
+            illum distinctio. Sit sunt magnam aut.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="noticias_e_instalaciones ancho">
+      <div class="noticias_promociones_info">
+        <h2>Recibe noticias y promociones de SPA SALON</h2>
+        <br />
+        <p>Un lugar para consentirte de pies a cabeza</p>
+        <p>Servicio de salón estética y Spa personalizado</p>
+        <br />
+
+        <span>TELEFONO</span>: <a href="tel:9994208871">999 420 8871</a><br />
+        <span>CORREO</span>:
+        <a href="mailto:info@spasalon.com?subject=Promociones">
+          info@spasalon.com</a
+        >
+        <div class="formulario">
+          <h3>Tu dirección de correo electrónico</h3>
+          <br />
+          <form action="" method="get" id="formulario">
+            <input
+              type="email"
+              placeholder="* tunombre@example.com"
+              id="correo"
+            /><br /><br />
+            <button type="button" id="btn_enviar">Enviar</button>
+          </form>
+        </div>
+      </div>
+      <div class="nuestras_instalaciones">
+        <h2>Nuestras Instalaciones</h2>
+        <br /><br />
+        <iframe
+          width="500"
+          height="315"
+          src="https://www.youtube.com/embed/w4qaODLR_Xg?si=NUocg7z7irsQJQK3"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen
+        ></iframe>
+      </div>
+    </div>
+    <div class="pie_pagina">
+      <div class="pie_pagina_info ancho">
+        <div class="logo_pie">
+          <a href="#"><img src="imagenes/logo_spa.png" alt="" /></a>
+        </div>
+        <div class="datos_alumno">
+          <p>
+            Alfonso Barragán Romero <br />
+            Programación Web <br />
+            7SA
+          </p>
+        </div>
+      </div>
+    </div>
+    <script type="text/javascript">
+      $("#btn_enviar").click(function () {
+        // 2. Validar Correo Electrónico (Vacío y Formato)
+        if ($("#correo").val().trim() === "") {
+          alert("Escribe tu correo electrónico.");
+          $("#correo").focus();
+          return 0;
+        }
+        // VALIDACIÓN DE FORMATO
+        if (!$("#correo")[0].checkValidity()) {
+          alert(
+            "Escribe correctamente tu correo electrónico (ej: tu@dominio.com) No uses ñ."
+          );
+          $("#correo").focus();
+          return 0;
+        }
+
+        // Si todo está bien, enviar el formulario
+        document.getElementById("formulario").submit();
+      });
+    </script>
+  </body>
+</html>

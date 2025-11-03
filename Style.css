@@ -1,0 +1,242 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    line-height: 24px;
+}
+.ancho{
+    max-width: 1200px;
+    margin: auto;
+}
+.cabecera{
+    background-color: #fff9f1;
+    border-top: 15px #ff3281 solid;
+    padding: 10px;
+}
+.logo{
+    display: inline-block;
+    width: 50%;
+    text-align: left;
+    vertical-align: middle;
+}
+.redes{
+    display: inline-block;
+    width: 49%;
+    text-align: right;
+    font-size: 0;
+    vertical-align: middle;
+}
+.redes a{
+    margin-right: 5px;
+}
+
+.menu{
+    border: 3px black solid;
+    text-align: center;
+    font-size: 0;
+    margin-bottom: 20px;
+}
+.menu a{
+    display: inline-block;
+    padding: 8px 100px;
+    font-size: 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+.menu a:hover{
+    background-color: #ff3281;
+    color: #fff9f1;
+}
+.promociones{
+    background-image: url(imagenes/fondopiedras.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 528px;
+}
+.promociones_info h1, h3{
+    color: white;
+}
+.promociones_info h3{
+    font-size: 20px;
+    font-weight: normal;
+}
+.promociones_info{
+    text-align: center;
+    padding: 200px;
+    width: 80%;
+}
+.promociones_info a{
+    padding: 10px 20px;
+    border: 2px #ff3281 solid;
+    margin-right: 30px;   
+    color: white;
+    text-decoration: none;
+}
+.promociones_info a:hover{
+    background-color: #ff3281;
+
+}
+.promociones_info a:active{
+    color: #fff9f1;
+}
+.productos_science{
+    margin-top: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+.productos_science_info{
+    display: inline-block;
+    width: 50%;
+    vertical-align: middle;
+    padding-left: 10px;
+}
+
+.productos_science_info h2{
+    font-size: 30px;
+    text-align: left;
+}
+.productos_science_info p{
+    font-size: 16.2px;
+    line-height: 30px;
+    text-align: left;
+}
+.productos_science_img{
+    display: inline-block;
+    width: 49%;
+    vertical-align: middle;
+    text-align: right;
+}
+
+
+.buscamos_talento{
+    background-color: #fff9f1;
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+    padding: 20px;
+}
+.buscamos_talento h2{
+    font-size: 30px;
+}
+.buscamos_talento h3{
+    color: #333;
+}
+.buscamos_talento_img{
+    display: inline-block;
+    width: 49%;
+    vertical-align: middle;
+    margin-right: 15px;
+}
+.buscamos_talento_img img{
+    border-radius: 10px;
+    height: 425px;
+}
+.buscamos_talento_texto{
+    display: inline-block;
+    width: 49%;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.noticias_e_instalaciones{
+    text-align: center;
+    padding-bottom: 90px;
+}
+.noticias_promociones_info{
+    width: 550px;
+    display: inline-block;
+    vertical-align: top;
+    text-align: left;
+    margin-right: 50px;
+}
+.noticias_e_instalaciones h2{
+    font-size: 36px;
+    line-height: 40px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.noticias_promociones_info h3{
+    color: #333;
+    font-size: 16px;
+}
+.noticias_promociones_info span{
+    color: #ff3281;
+    font-weight: bold;
+}
+.noticias_promociones_info a{
+    text-decoration: none;
+    color: #333;
+}
+.noticias_promociones_info .formulario{
+    border: 4px #ff3281 solid;
+    border-radius: 5px;
+    padding: 10px;
+}
+.formulario input{
+    width: 100%;
+    padding: 10px;
+    border-radius: 5px;
+    border: 2px #a8a8a8 solid;
+}
+.formulario button{
+    color: white;
+    font-weight: bold;
+    background-color: black;
+    padding: 10px;
+
+    width: 200px;
+
+}
+.formulario button:hover{
+    background-color: #333;
+}
+.nuestras_instalaciones{
+    width: 580px;
+    display: inline-block;
+    text-align: left;
+    margin-left: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.pie_pagina{
+    background-color: #fff9f1;
+    padding: 25px;
+    border-bottom: 15px #ff3281 solid;
+    
+}
+.pie_pagina .logo_pie{
+    display: inline-block;
+    width: 49%;
+    vertical-align: middle;
+
+}
+.pie_pagina .datos_alumno{
+    text-align: right;
+    display: inline-block;
+    width: 49%;
+    vertical-align: middle;
+}
+.pie_pagina p{
+    color: #ff3281;
+    font-weight: bold;
+
+}
